@@ -1,3 +1,3 @@
 variable "bucketname" {
-  default = "my-terraformprojectwebsite2025"
+  default = "my-terraformprojectwebsite2026"
 }
