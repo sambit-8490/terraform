@@ -1,3 +1,9 @@
+## Architecture
+
+![Terraform S3 static website architecture](terraform-s3-project.png)
+
+
+
 # Static Website on AWS S3 with Terraform
 
 A practice project that hosts a static website on Amazon S3 using Terraform.
